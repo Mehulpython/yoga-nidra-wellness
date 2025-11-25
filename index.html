@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Retreat - Transformative Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">🧘 Yoga Retreat</a>
+            <ul class="nav-menu">
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#retreats">Retreats</a></li>
+                <li><a href="ayurveda-treatments.html">Ayurveda</a></li>
+                <li><a href="#membership">Membership</a></li>
+                <li><a href="#contact">Book</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero/Title Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-bg parallax" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1920&q=80'); background-size: cover; background-position: center; filter: brightness(0.6);"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <div class="om-symbol">ॐ</div>
+                <h1 class="hero-title">Yoga Nidra</h1>
+                <p class="hero-subtitle">Visual Journey of Transformation</p>
+                <p class="hero-desc">Discover serenity through immersive visual storytelling</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vlog Section - Netflix Style Video Grid -->
+    <section id="vlog" class="vlog">
+        <div class="vlog-container">
+            <h2>Yoga Nidra Vlogs</h2>
+            <p class="vlog-subtitle">Explore our collection of transformative yoga practices and wellness content</p>
+            
+            <!-- Featured Vlog -->
+            <div class="featured-vlog">
+                <div class="featured-vlog-content">
+                    <div class="featured-vlog-bg">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/7CTsdbf81W8?autoplay=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 8px;"></iframe>
+                    </div>
+                    <div class="featured-vlog-info">
+                        <h3>The Heart of Yoga Nidra: Guided Journey to Inner Peace</h3>
+                        <p class="featured-duration">45 minutes • All Levels</p>
+                        <p class="featured-desc">Discover the transformative power of Yoga Nidra in this immersive guided session. Learn ancient techniques combined with modern wellness practices to achieve deep relaxation and mental clarity.</p>
+                        <button class="btn btn-primary" onclick="window.open('https://www.youtube.com/watch?v=7CTsdbf81W8', '_blank')">Watch Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vlog Categories -->
+            <div class="vlog-categories">
+                <button class="category-btn active" data-category="all">All Videos</button>
+                <button class="category-btn" data-category="morning">Morning Sessions</button>
+                <button class="category-btn" data-category="meditation">Meditation</button>
+                <button class="category-btn" data-category="pilates">Pilates</button>
+                <button class="category-btn" data-category="wellness">Wellness</button>
+            </div>
+
+            <!-- Vlog Grid -->
+            <div class="vlog-grid">
+                <!-- Large Featured Card -->
+                <div class="vlog-card large" data-category="morning" onclick="window.open('https://www.youtube.com/watch?v=7CTsdbf81W8', '_blank')">
+                    <div class="vlog-card-bg morning-session" style="background-image: url('https://img.youtube.com/vi/7CTsdbf81W8/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>Morning Yoga for Stiffness & Joint Mobility</h4>
+                        <p class="duration">20 min • Beginner</p>
+                    </div>
+                </div>
+
+                <!-- Regular Cards -->
+                <div class="vlog-card" data-category="meditation" onclick="window.open('https://www.youtube.com/watch?v=T9JHOtyBHOA', '_blank')">
+                    <div class="vlog-card-bg meditation-session" style="background-image: url('https://img.youtube.com/vi/T9JHOtyBHOA/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>Meditation to Break Free From Autopilot Living</h4>
+                        <p class="duration">15 min • All Levels</p>
+                    </div>
+                </div>
+
+                <div class="vlog-card" data-category="pilates" onclick="window.open('https://www.youtube.com/watch?v=Vr3h5X9kmUo', '_blank')">
+                    <div class="vlog-card-bg pilates-session" style="background-image: url('https://img.youtube.com/vi/Vr3h5X9kmUo/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>Pilates Workout For Sleek, Strong Legs</h4>
+                        <p class="duration">30 min • Intermediate</p>
+                    </div>
+                </div>
+
+                <div class="vlog-card" data-category="morning" onclick="window.open('https://www.youtube.com/watch?v=Av7yZ_2yl2A', '_blank')">
+                    <div class="vlog-card-bg yoga-inner" style="background-image: url('https://img.youtube.com/vi/Av7yZ_2yl2A/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>45 Min Yoga For Inner Peace & Open Heart</h4>
+                        <p class="duration">45 min • All Levels</p>
+                    </div>
+                </div>
+
+                <div class="vlog-card" data-category="wellness" onclick="window.open('https://www.youtube.com/watch?v=4TQsfBYCyKQ', '_blank')">
+                    <div class="vlog-card-bg prenatal" style="background-image: url('https://img.youtube.com/vi/4TQsfBYCyKQ/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>Gentle Prenatal Workout</h4>
+                        <p class="duration">25 min • Beginner</p>
+                    </div>
+                </div>
+
+                <div class="vlog-card" data-category="wellness" onclick="window.open('https://www.youtube.com/watch?v=7CTsdbf81W8', '_blank')">
+                    <div class="vlog-card-bg sciatica" style="background-image: url('https://img.youtube.com/vi/7CTsdbf81W8/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>Yoga For Back Pain & Sciatica</h4>
+                        <p class="duration">30 min • All Levels</p>
+                    </div>
+                </div>
+
+                <div class="vlog-card" data-category="meditation" onclick="window.open('https://www.youtube.com/watch?v=T9JHOtyBHOA', '_blank')">
+                    <div class="vlog-card-bg ashtanga" style="background-image: url('https://img.youtube.com/vi/T9JHOtyBHOA/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>20 Min Ashtanga Inspired Yoga</h4>
+                        <p class="duration">20 min • Intermediate</p>
+                    </div>
+                </div>
+
+                <div class="vlog-card" data-category="wellness" onclick="window.open('https://www.youtube.com/watch?v=Vr3h5X9kmUo', '_blank')">
+                    <div class="vlog-card-bg stress-relief" style="background-image: url('https://img.youtube.com/vi/Vr3h5X9kmUo/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>Yoga For Stress & Anxiety Relief</h4>
+                        <p class="duration">35 min • Beginner</p>
+                    </div>
+                </div>
+
+                <div class="vlog-card" data-category="pilates" onclick="window.open('https://www.youtube.com/watch?v=Av7yZ_2yl2A', '_blank')">
+                    <div class="vlog-card-bg fullbody" style="background-image: url('https://img.youtube.com/vi/Av7yZ_2yl2A/maxresdefault.jpg'); background-size: cover; background-position: center;">
+                        <span class="play-icon">▶️</span>
+                    </div>
+                    <div class="vlog-card-content">
+                        <h4>30 Min Full Body Workout For Results</h4>
+                        <p class="duration">30 min • Advanced</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Button -->
+            <div class="view-all-container">
+                <button class="btn btn-secondary">View All Videos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery/Story Section -->
+    <section id="gallery" class="gallery">
+        <div class="gallery-container">
+            <div class="gallery-item large" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80'); background-size: cover; background-position: center;">
+                <div class="gallery-overlay"></div>
+                <h3>Morning Yoga Session</h3>
+            </div>
+            <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1493514789531-586cb221d7d7?w=500&q=80'); background-size: cover; background-position: center;">
+                <div class="gallery-overlay"></div>
+                <h3>Sunrise Ritual</h3>
+            </div>
+            <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1544465544-9c2f4d2e0c8f?w=500&q=80'); background-size: cover; background-position: center;">
+                <div class="gallery-overlay"></div>
+                <h3>Meditation Practice</h3>
+            </div>
+            <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1508615039623-a25605d2938d?w=500&q=80'); background-size: cover; background-position: center;">
+                <div class="gallery-overlay"></div>
+                <h3>Nature Connection</h3>
+            </div>
+            <div class="gallery-item large" style="background-image: url('https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=800&q=80'); background-size: cover; background-position: center;">
+                <div class="gallery-overlay"></div>
+                <h3>Retreat Location</h3>
+            </div>
+            <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=80'); background-size: cover; background-position: center;">
+                <div class="gallery-overlay"></div>
+                <h3>Evening Meditation</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="journey" class="journey">
+        <div class="journey-container">
+            <div class="journey-content">
+                <h2>Our Transformative Journey</h2>
+                <p>Welcome to a sanctuary where ancient yoga wisdom meets modern wellness. Through visual storytelling, we capture the profound transformation that unfolds during our retreats.</p>
+                <p>Every moment documented is a testament to the power of breath, movement, and community in creating lasting change.</p>
+                <div class="story-highlights">
+                    <div class="highlight">
+                        <span class="icon">🎬</span>
+                        <h4>Visual Storytelling</h4>
+                        <p>Immersive content capturing transformation</p>
+                    </div>
+                    <div class="highlight">
+                        <span class="icon">🧘</span>
+                        <h4>Expert Guidance</h4>
+                        <p>Certified instructors leading journeys</p>
+                    </div>
+                    <div class="highlight">
+                        <span class="icon">🌍</span>
+                        <h4>Global Community</h4>
+                        <p>Seekers from around the world</p>
+                    </div>
+                </div>
+            </div>
+            <div class="journey-visual" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80'); background-size: cover; background-position: center;"></div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section class="image-section">
+        <div class="image-section-container">
+            <h2>Yoga Through the Lens</h2>
+            <div class="image-grid">
+                <div class="image-grid-item medium" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&q=80'); background-size: cover; background-position: center;"></div>
+                <div class="image-grid-item small" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=300&q=80'); background-size: cover; background-position: center;"></div>
+                <div class="image-grid-item medium" style="background-image: url('https://images.unsplash.com/photo-1508615039623-a25605d2938d?w=500&q=80'); background-size: cover; background-position: center;"></div>
+                <div class="image-grid-item large" style="background-image: url('https://images.unsplash.com/photo-1493514789531-586cb221d7d7?w=800&q=80'); background-size: cover; background-position: center;"></div>
+                <div class="image-grid-item small" style="background-image: url('https://images.unsplash.com/photo-1544465544-9c2f4d2e0c8f?w=300&q=80'); background-size: cover; background-position: center;"></div>
+                <div class="image-grid-item medium" style="background-image: url('https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=500&q=80'); background-size: cover; background-position: center;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Sessions -->
+    <section id="sessions" class="sessions">
+        <h2>Featured Sessions</h2>
+        <div class="sessions-container">
+            <div class="session-card">
+                <div class="session-video-container" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&q=80'); background-size: cover; background-position: center;">
+                    <span class="play-btn">Play</span>
+                </div>
+                <div class="session-info">
+                    <h3>7-Day Yoga Retreat</h3>
+                    <p class="duration">7 Days • Beginner to Advanced</p>
+                    <p class="description">Transform your body and mind in one week of intensive yoga, meditation, and wellness practices.</p>
+                    <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Book Session</button>
+                </div>
+            </div>
+
+            <div class="session-card">
+                <div class="session-video-container" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=80'); background-size: cover; background-position: center;">
+                    <span class="play-btn">Play</span>
+                </div>
+                <div class="session-info">
+                    <h3>Weekend Wellness Escape</h3>
+                    <p class="duration">3 Days • All Levels</p>
+                    <p class="description">A quick retreat for those seeking a short break from their routine. Perfect for beginners.</p>
+                    <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Book Session</button>
+                </div>
+            </div>
+
+            <div class="session-card">
+                <div class="session-video-container" style="background-image: url('https://images.unsplash.com/photo-1544465544-9c2f4d2e0c8f?w=500&q=80'); background-size: cover; background-position: center;">
+                    <span class="play-btn">Play</span>
+                </div>
+                <div class="session-info">
+                    <h3>Advanced Yoga Immersion</h3>
+                    <p class="duration">14 Days • Advanced</p>
+                    <p class="description">Deep dive into advanced yoga techniques, philosophy, and spiritual practices.</p>
+                    <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Book Session</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Testimonials Section -->
+    <section class="testimonials">
+        <h2>Transformation Stories</h2>
+        <div class="testimonials-container">
+            <div class="testimonial-item" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&q=80');">
+                <div class="testimonial-overlay"></div>
+                <div class="testimonial-content">
+                    <div class="testimonial-video">🎥</div>
+                    <h4>Sarah's Journey</h4>
+                    <p>"This retreat changed my perspective on life. Highly recommended!"</p>
+                </div>
+            </div>
+            <div class="testimonial-item" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80');">
+                <div class="testimonial-overlay"></div>
+                <div class="testimonial-content">
+                    <div class="testimonial-video">🎥</div>
+                    <h4>James' Experience</h4>
+                    <p>"Found inner peace I didn't know I was looking for."</p>
+                </div>
+            </div>
+            <div class="testimonial-item" style="background-image: url('https://images.unsplash.com/photo-1493514789531-586cb221d7d7?w=400&q=80');">
+                <div class="testimonial-overlay"></div>
+                <div class="testimonial-content">
+                    <div class="testimonial-video">🎥</div>
+                    <h4>Emma's Transformation</h4>
+                    <p>"The best investment in myself I've ever made."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Retreats Section - Elena Brower Inspired -->
+    <section id="retreats" class="retreats">
+        <div class="retreats-container">
+            <div class="retreats-header">
+                <h2>Retreats I'm Leading</h2>
+                <p class="retreats-tagline">Experience transformative yoga and wellness retreats designed for deep inner work and community connection</p>
+            </div>
+
+            <div class="retreats-grid">
+                <!-- Retreat 1 -->
+                <div class="retreat-card">
+                    <div class="retreat-image" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="retreat-content">
+                        <h3>Himalayan Yoga Nidra Retreat</h3>
+                        <p class="retreat-subtitle">Deep Sleep & Inner Peace</p>
+                        <div class="retreat-details">
+                            <span class="detail-item">📅 March 15-22, 2025</span>
+                            <span class="detail-item">📍 Rishikesh, India</span>
+                            <span class="detail-item">👥 Limited to 12 participants</span>
+                        </div>
+                        <p class="retreat-description">
+                            Journey into the mystical valleys of the Himalayas for an immersive 8-day exploration of Yoga Nidra—the yoga of conscious sleep. In this sacred space, we'll dive deep into guided practices, meditation, and the ancient wisdom traditions that teach us how to truly rest and restore.
+                        </p>
+                        <div class="retreat-pricing">
+                            <span class="price">$1,899</span>
+                            <span class="price-desc">All-inclusive</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Retreat 2 -->
+                <div class="retreat-card">
+                    <div class="retreat-image" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="retreat-content">
+                        <h3>Coastal Wellness Escape</h3>
+                        <p class="retreat-subtitle">Yoga, Breathwork & Ocean Healing</p>
+                        <div class="retreat-details">
+                            <span class="detail-item">📅 April 5-12, 2025</span>
+                            <span class="detail-item">📍 Bali, Indonesia</span>
+                            <span class="detail-item">👥 Limited to 15 participants</span>
+                        </div>
+                        <p class="retreat-description">
+                            Awaken to the rhythm of ocean waves as we combine flowing yoga sequences with breathwork practices. This coastal sanctuary offers the perfect blend of movement, stillness, and nature connection—designed to reset your nervous system and reconnect you with your inner sanctuary.
+                        </p>
+                        <div class="retreat-pricing">
+                            <span class="price">$1,599</span>
+                            <span class="price-desc">All-inclusive</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Retreat 3 -->
+                <div class="retreat-card">
+                    <div class="retreat-image" style="background-image: url('https://images.unsplash.com/photo-1493514789531-586cb221d7d7?w=600&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="retreat-content">
+                        <h3>Mountain Meditation Intensive</h3>
+                        <p class="retreat-subtitle">Silence, Stillness & Self-Discovery</p>
+                        <div class="retreat-details">
+                            <span class="detail-item">📅 May 10-17, 2025</span>
+                            <span class="detail-item">📍 Swiss Alps, Switzerland</span>
+                            <span class="detail-item">👥 Limited to 10 participants</span>
+                        </div>
+                        <p class="retreat-description">
+                            In the embrace of towering peaks, we descend into profound silence and stillness. This intimate retreat combines extended meditation sessions, mindful hiking, and contemplative practices to help you access the clarity that lives beneath the noise of daily life.
+                        </p>
+                        <div class="retreat-pricing">
+                            <span class="price">$2,299</span>
+                            <span class="price-desc">All-inclusive</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="retreat-note">
+                <p><strong>What's Included:</strong> Accommodation • All meals (vegetarian) • Daily yoga & meditation classes • Guided practices & workshops • Retreat materials • Community experience</p>
+                <p><strong>Note:</strong> Early bird discount (10%) available for registrations completed 60 days prior to retreat start date.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership & Classes Section - Melissa Wood Health Inspired -->
+    <section id="membership" class="membership">
+        <div class="membership-container">
+            <div class="membership-header">
+                <h2>Choose Your Practice</h2>
+                <p class="membership-tagline">Join a community of practitioners and unlock unlimited access to transformative yoga sessions</p>
+            </div>
+
+            <!-- Membership Tiers -->
+            <div class="membership-tiers">
+                <div class="membership-card">
+                    <div class="tier-badge">Most Popular</div>
+                    <h3>Monthly</h3>
+                    <div class="price">
+                        <span class="amount">$19</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Unlimited on-demand classes</li>
+                        <li>✓ New classes weekly</li>
+                        <li>✓ All levels (Beginner - Advanced)</li>
+                        <li>✓ Mobile app access</li>
+                        <li>✓ Community forum</li>
+                    </ul>
+                    <button class="btn btn-membership">Start Monthly</button>
+                </div>
+
+                <div class="membership-card featured">
+                    <div class="tier-badge premium">Best Value</div>
+                    <h3>Annual</h3>
+                    <div class="price">
+                        <span class="amount">$179</span>
+                        <span class="period">/year</span>
+                    </div>
+                    <p class="savings">Save 25% with annual plan</p>
+                    <ul class="features">
+                        <li>✓ Unlimited on-demand classes</li>
+                        <li>✓ Weekly live group sessions</li>
+                        <li>✓ Monthly 1-on-1 guidance calls</li>
+                        <li>✓ Exclusive retreat discounts (15%)</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Mobile app access</li>
+                    </ul>
+                    <button class="btn btn-membership btn-featured">Start Annual</button>
+                </div>
+
+                <div class="membership-card">
+                    <div class="tier-badge">Premium</div>
+                    <h3>Premium</h3>
+                    <div class="price">
+                        <span class="amount">$49</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features">
+                        <li>✓ Everything in Monthly</li>
+                        <li>✓ Weekly live group sessions</li>
+                        <li>✓ Bi-weekly 1-on-1 calls</li>
+                        <li>✓ 20% retreat discounts</li>
+                        <li>✓ Exclusive workshops</li>
+                        <li>✓ Priority support</li>
+                    </ul>
+                    <button class="btn btn-membership">Start Premium</button>
+                </div>
+            </div>
+
+            <!-- Live Classes Schedule -->
+            <div class="live-classes">
+                <h3>This Week's Live Sessions</h3>
+                <p class="classes-subtitle">Join live group classes with our certified instructors</p>
+                
+                <div class="classes-grid">
+                    <div class="class-card">
+                        <div class="class-time">
+                            <span class="day">MON</span>
+                            <span class="time">6:00 AM</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Morning Flow & Meditation</h4>
+                            <p>45 minutes • All Levels</p>
+                            <p class="instructor">Led by Yoga Master</p>
+                        </div>
+                        <button class="btn-join">Join Live</button>
+                    </div>
+
+                    <div class="class-card">
+                        <div class="class-time">
+                            <span class="day">WED</span>
+                            <span class="time">6:00 PM</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Yoga Nidra: Guided Rest</h4>
+                            <p>60 minutes • All Levels</p>
+                            <p class="instructor">Led by Yoga Master</p>
+                        </div>
+                        <button class="btn-join">Join Live</button>
+                    </div>
+
+                    <div class="class-card">
+                        <div class="class-time">
+                            <span class="day">FRI</span>
+                            <span class="time">5:30 PM</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Power Vinyasa Flow</h4>
+                            <p>50 minutes • Intermediate</p>
+                            <p class="instructor">Led by Yoga Master</p>
+                        </div>
+                        <button class="btn-join">Join Live</button>
+                    </div>
+
+                    <div class="class-card">
+                        <div class="class-time">
+                            <span class="day">SAT</span>
+                            <span class="time">7:00 AM</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Gentle Yoga & Yin</h4>
+                            <p>55 minutes • All Levels</p>
+                            <p class="instructor">Led by Yoga Master</p>
+                        </div>
+                        <button class="btn-join">Join Live</button>
+                    </div>
+
+                    <div class="class-card">
+                        <div class="class-time">
+                            <span class="day">SUN</span>
+                            <span class="time">8:00 AM</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Community Breathwork</h4>
+                            <p>40 minutes • Beginner</p>
+                            <p class="instructor">Led by Yoga Master</p>
+                        </div>
+                        <button class="btn-join">Join Live</button>
+                    </div>
+
+                    <div class="class-card">
+                        <div class="class-time">
+                            <span class="day">SUN</span>
+                            <span class="time">6:00 PM</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Deep Restorative Practice</h4>
+                            <p>75 minutes • All Levels</p>
+                            <p class="instructor">Led by Yoga Master</p>
+                        </div>
+                        <button class="btn-join">Join Live</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- On-Demand Library -->
+            <div class="ondemand-library">
+                <h3>Explore Our Library</h3>
+                <p class="library-subtitle">Browse hundreds of classes at your own pace</p>
+                
+                <div class="library-categories">
+                    <div class="category-item">
+                        <span class="category-icon">🧘</span>
+                        <h4>Yoga Nidra</h4>
+                        <p>234 classes</p>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-icon">💪</span>
+                        <h4>Vinyasa Flow</h4>
+                        <p>189 classes</p>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-icon">🌿</span>
+                        <h4>Yin & Restorative</h4>
+                        <p>156 classes</p>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-icon">🎯</span>
+                        <h4>Meditation</h4>
+                        <p>198 classes</p>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-icon">🕉️</span>
+                        <h4>Philosophy & Wisdom</h4>
+                        <p>87 classes</p>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-icon">💨</span>
+                        <h4>Breathwork</h4>
+                        <p>142 classes</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why Choose Us -->
+            <div class="why-section">
+                <h3>Why Join Our Community</h3>
+                <div class="why-grid">
+                    <div class="why-item">
+                        <div class="why-icon">✨</div>
+                        <h4>Expert Instructors</h4>
+                        <p>Learn from certified yoga masters and wellness experts</p>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">🎯</div>
+                        <h4>Personalized Path</h4>
+                        <p>Tailor your practice to your goals and experience level</p>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">🌍</div>
+                        <h4>Global Community</h4>
+                        <p>Connect with like-minded practitioners worldwide</p>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">📱</div>
+                        <h4>Practice Anywhere</h4>
+                        <p>Access classes on any device, anytime you need</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Booking Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Ready to Begin Your Journey?</h2>
+            <p class="contact-subtitle">Book your transformative yoga retreat experience</p>
+            
+            <div class="contact-content">
+                <div class="booking-form">
+                    <form onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="retreat" required>
+                                <option value="">Select a Session</option>
+                                <option value="weekend">Weekend Wellness - $399</option>
+                                <option value="7day">7-Day Retreat - $999</option>
+                                <option value="14day">14-Day Immersion - $1,799</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Tell us about yourself..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Book Your Retreat</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-box">
+                        <h3>📧 Email</h3>
+                        <a href="mailto:info@yogaretreat.com">info@yogaretreat.com</a>
+                    </div>
+                    <div class="info-box">
+                        <h3>📍 Location</h3>
+                        <p>Serene Mountain Valley<br>Retreat Center</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>🎬 Follow Our Journey</h3>
+                        <div class="social-links">
+                            <a href="#" target="_blank">YouTube</a>
+                            <a href="#" target="_blank">Instagram</a>
+                            <a href="#" target="_blank">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Yoga Retreat. Transforming lives through visual storytelling.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

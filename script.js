@@ -81,4 +81,32 @@ window.addEventListener('scroll', function() {
     } else {
         navbar.style.boxShadow = '0 2px 10px rgba(0,0,0,0.08)';
     }
+
+    // Back to top button
+    const btn = document.querySelector('.back-to-top');
+    if (btn) {
+        btn.classList.toggle('visible', window.scrollY > 400);
+    }
+});
+
+// Scroll animations - IntersectionObserver
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('animated');
+        }
+    });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.gallery-item, .vlog-card, .session-card, .testimonial-item, .retreat-card, .membership-card, .why-item, .class-card').forEach(el => {
+    el.classList.add('animate-on-scroll');
+    observer.observe(el);
+});
+
+// Close mobile menu on link click
+document.querySelectorAll('.nav-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.querySelector('.nav-menu').classList.remove('open');
+        document.querySelector('.hamburger').classList.remove('active');
+    });
 });

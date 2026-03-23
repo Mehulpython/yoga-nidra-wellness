@@ -5,12 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yoga Retreat - Transformative Journey</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧘</text></svg>">
+    <meta name="description" content="Yoga Nidra Wellness - Transformative yoga, meditation, and Ayurvedic wellness. Book luxury retreats, join membership, and begin your journey.">
+    <meta property="og:title" content="Yoga Nidra Wellness - Transformative Journey">
+    <meta property="og:description" content="Discover serenity through yoga, meditation, and Ayurvedic treatments. Book luxury retreats worldwide.">
+    <meta property="og:type" content="website">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="#home" class="logo">🧘 Yoga Retreat</a>
+            <button class="hamburger" onclick="this.classList.toggle('active');document.querySelector('.nav-menu').classList.toggle('open');" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
             <ul class="nav-menu">
                 <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#journey">Journey</a></li>
@@ -32,6 +41,7 @@
                 <h1 class="hero-title">Yoga Nidra</h1>
                 <p class="hero-subtitle">Visual Journey of Transformation</p>
                 <p class="hero-desc">Discover serenity through immersive visual storytelling</p>
+                <a href="#contact" class="hero-cta">Start Your Journey →</a>
             </div>
         </div>
     </section>
@@ -672,9 +682,24 @@
         </div>
     </section>
 
+    <!-- Newsletter Signup -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <h2>🌿 Stay Connected</h2>
+            <p>Join our community for wellness tips, retreat updates, and exclusive offers.</p>
+            <form action="https://formspree.io/f/mykdrobb" method="POST" class="newsletter-form">
+                <input type="email" name="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
     <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2024 Yoga Retreat. Transforming lives through visual storytelling.</p>
+        <p>&copy; 2026 Yoga Retreat. Transforming lives through visual storytelling.</p>
     </footer>
 
     <script src="script.js"></script>
